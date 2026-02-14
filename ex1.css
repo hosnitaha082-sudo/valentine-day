@@ -1,0 +1,77 @@
+body{
+    background-image: url("6d2c784341d6e777cbdf90a979130de6.jpg");
+    background-size: cover;
+}
+
+
+h2{
+    text-align: center;
+    color: black;
+    font-style: italic;
+
+
+}
+h4{
+    text-align: center;
+    color: black;
+    font-style: italic
+}
+img{
+    width: 300px;
+    
+    display: block;
+    margin-bottom: 10px;
+        
+    
+}
+   
+
+
+p{
+   
+    margin: 0px;
+    font-size: 25px;
+    font-weight: bold;
+}
+fieldset{
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+#im5{
+    width: 300px;
+    height: 500px;
+}
+#im6{
+    width: 300px;
+    height: 400px;
+}
+#fil1{
+    background-image: url("026024bf-06dc-4c1c-9100-b931eeb05f83.jpg");
+    background-size: cover;
+    width: 600px;
+    height: 500px;
+
+   
+    background-repeat: no-repeat;
+}
+
+    
+
+div{
+    display: flex;
+    gap: 60px;
+    
+}
+#fil2{
+    background-image: url("WhatsApp\ Image\ 2026-02-07\ at\ 21.51.41.jpeg");
+    background-size: cover;
+    width: 400px;
+    height: 600px;
+   
+  
+    background-repeat: no-repeat;
+}
+p{
+    font-style: oblique;
+}
